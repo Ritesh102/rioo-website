@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: rioo-website
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build && npm run seed
+    startCommand: node server/index.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+    disk:
+      name: rioo-data
+      mountPath: /opt/render/project/src/data
+      sizeGB: 1
