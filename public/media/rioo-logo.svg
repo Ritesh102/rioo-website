@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 72" fill="none" aria-hidden="true">
+  <path fill="#fff" d="M8 10h28c16.5 0 28 9.2 28 24.2S52.5 58.5 36 58.5H28v13.5H8V10zm20 33.2h7.2c6.6 0 10.8-3.4 10.8-9S41.8 25.3 35.2 25.3H28v17.9z"/>
+  <rect x="68" y="28" width="11" height="30.5" rx="1.5" fill="#fff"/>
+  <circle cx="73.5" cy="16.5" r="6.2" fill="#fff"/>
+  <circle cx="112" cy="42" r="22" stroke="#fff" stroke-width="3.5"/>
+  <defs>
+    <linearGradient id="o" x1="132" y1="18" x2="178" y2="68" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7c5cff"/>
+      <stop offset=".35" stop-color="#ff3d81"/>
+      <stop offset=".65" stop-color="#ff6b4a"/>
+      <stop offset="1" stop-color="#ffb347"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(148 34) rotate(90) scale(28)">
+      <stop stop-color="#fff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="148" cy="42" r="22" fill="url(#o)"/>
+  <circle cx="148" cy="42" r="22" fill="url(#shine)"/>
+</svg>
