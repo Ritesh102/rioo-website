@@ -88,6 +88,60 @@ export const clients = [
   },
 ]
 
+export const services = [
+  {
+    name: 'Strategy & Planning',
+    copy: 'We map the brief to the market and leave you with a clear path, not a slide deck that dies in a folder.',
+  },
+  {
+    name: 'Brand Identity',
+    copy: 'Systems that hold up from packaging to product UI — distinctive without being fragile.',
+  },
+  {
+    name: 'Web & Mobile',
+    copy: 'Sites and apps that feel like the brand in motion, built for how people actually move through them.',
+  },
+  {
+    name: 'Performance & SEO',
+    copy: 'Paid and organic growth that protects the idea while it finds the people who need it.',
+  },
+  {
+    name: 'Social Media Management',
+    copy: 'A steady voice in the feed — content, creators, and campaigns that stay on-brief.',
+  },
+  {
+    name: 'Films & Photoshoots',
+    copy: 'Stills and motion made for the cut and the scroll, not stock that almost fits.',
+  },
+  {
+    name: 'TVCs',
+    copy: 'Films with pace and a clear offer — built to land on screen and hold in the feed.',
+  },
+]
+
+export const impact = [
+  {
+    value: '3.5x',
+    label: 'Sales lift',
+    note: 'On creator-led campaigns for retail and F&B brands.',
+  },
+  {
+    value: '2.3M+',
+    label: 'Views',
+    note: 'Across film and social work shipped in the last year.',
+  },
+  {
+    value: '70K+',
+    label: 'Engagements',
+    note: 'Comments, shares, and saves on brand content we ran.',
+  },
+  {
+    value: '40+',
+    label: 'Brands',
+    note: 'From first identity systems to ongoing social retainers.',
+  },
+]
+
 export const footerLinks = [
   'Ask a Question',
   'Share a Brief',
