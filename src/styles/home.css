@@ -180,7 +180,8 @@
   position: absolute;
   left: 50%;
   top: 46%;
-  z-index: 3;
+  /* Above hero-veil so the headline can be a stable LCP candidate */
+  z-index: 9;
   width: min(92vw, 48rem);
   transform: translate(-50%, -50%);
   text-align: center;
@@ -204,8 +205,9 @@
 .showcase h1 em {
   display: block;
   font-style: normal;
-  transform: translateY(110%);
-  opacity: 0;
+  /* Keep headline paintable from first layout — opacity/offscreen slides cause NO_LCP / huge LCP */
+  transform: none;
+  opacity: 1;
 }
 
 /* Shared pivot: dome + ring scrub/scale together */
@@ -490,16 +492,6 @@
 .showcase.in .atmosphere {
   opacity: 1;
   transition: opacity 1.25s cubic-bezier(0.22, 1, 0.36, 1) 0.08s;
-}
-
-.showcase.in h1 em {
-  transform: none;
-  opacity: 1;
-  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.showcase.in h1 span:nth-child(2) em {
-  transition-delay: 0.1s;
 }
 
 .showcase.in .pill-wrap {
