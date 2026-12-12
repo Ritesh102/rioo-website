@@ -1,0 +1,9 @@
+node_modules
+dist
+data/*.sqlite
+data/*.sqlite-*
+.DS_Store
+*.local
+.env
+.vite
+lighthouse-*.json
